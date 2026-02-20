@@ -1,0 +1,140 @@
+*{
+    padding: auto;
+    margin: auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-language-override: inherit;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: rgb(20, 20, 20);
+    height: 100vh;
+    
+}
+#card{
+    width: 99%;
+    height: 67px;
+    background-color: rgb(180, 178, 178);
+    border-radius: 7px;
+    display: flex;
+    margin: 10px;
+    animation: divEnter 1.5s ease 0.7 forwards;
+}
+
+a{
+    padding-top: 10px;
+    display: flex;
+    color: rgb(87, 0, 0);
+    padding: 25px;
+    margin-left: 105px;
+    font-size: large;
+}
+#card img{
+    width: 35px;
+    height: 65px;
+    padding: 2px;
+    display: flex;
+    border-radius: 20px;
+    margin-left: 10px;
+
+}
+a:hover{
+    color: aqua;
+    padding: 10px;
+    font-size: xx-large;
+}
+#img{
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+}
+
+#img img{
+    display: flex;
+    width: 275px;
+    height: 310px;
+    margin: 120px;
+    border-radius: 30px;
+    animation: imgEnter 1.4s ease forwards;
+}
+h1{
+    display: flex;
+    color: rgb(12, 227, 255);
+    padding-left: 359px;
+    flex-direction: row-reverse;
+    animation: textEnter 1.4s ease 0.4 forwards;
+}
+p{
+    display: flex;
+    color: rgb(34, 196, 196);
+    width: 410px;
+    padding-left: 402px;
+    flex-direction: row-reverse;
+    animation: textEnter 1.5s ease 0.5 forwards;
+}
+/* homepage */
+#pagehome{
+    width: 90%;
+    height: 85vmax;
+    background-color: rgba(38, 37, 36, 0.888);
+    border-radius: 20px;
+    margin-top: 20px;
+    animation: divEnter 1.5s ease 0.7 forwards;
+}
+#pagehome img{
+    display: inline;
+    width: 275px;
+    height: 310px;
+    margin: 120px;
+    border-radius: 30px
+}
+#pagehome img:hover{
+    display: inline;
+    width: 275px;
+    height: 310px;
+    margin: 120px;
+    border-radius: 10px;
+}
+h2{
+    display: flex;
+    color: aqua;
+    padding-left: 490px; 
+    animation: divEnter 1.3s ease 0.5 forwards;
+}
+h3{
+    display: flex;
+    color: aqua;
+    padding-left: 509px;
+    animation: divEnter 1.3s ease 0.5 forwards; 
+}
+
+@keyframes imgEnter{
+    from{
+        opacity: 0;
+        transform: translateX(-80px);
+    }to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes textEnter{
+    from{
+        opacity: 0;
+        transform: translateX(80px);
+    }to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes divEnter{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
